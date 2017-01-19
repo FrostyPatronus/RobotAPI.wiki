@@ -1,3 +1,13 @@
 * Movement
 The RobotAPI preserves the names of all the CLinkbotI methods (=driveDistance= in the =CLinkbotI= class is also =driveDistance= in the =Robot= class)
 
+*The angles are in degrees, unless specified otherwise*
+
+** =driveDistance(double distance)=
+Robot drives forward.
+
+** =turnLeft(double angle)=
+Robot turns left with the angle specified. 
+
+** =turnRight(double angle)=
+Robot turns right with the angle specified. 
