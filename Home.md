@@ -13,9 +13,7 @@ RobotAPI is a program that wraps the annoying, convoluted syntax of the CLinkbot
 
 
 ### RobotAPI code 🥇 
-`
-double radius = 1.75, trackwidth = 3.69
+    double radius = 1.75, trackwidth = 3.69
 
-Robot robot = Robot(radius, trackwidth);
-robot.driveDistance(10, radius);
-`
+    Robot robot = Robot(radius, trackwidth);
+    robot.driveDistance(10);
