@@ -1,4 +1,4 @@
-For questions, DO NOT hesitate to email me:
+For questions, DO NOT HESITATE to email me:
 t.samson@nvusd.org
 
 Hope you have a nice day :-)
