@@ -2,7 +2,7 @@
 You can find guides and references to the RobotAPI here.
 
 ** What is RobotAPI?
-RobotAPI is a program that wraps the annoying, convoluted syntax of the CLinkbotI class so that you could make your complex robotics program simpler, cleaner and readable. It also has extra functions that helps you program complex actions in one line of code.
+RobotAPI is a program that wraps the annoying, convoluted syntax of the CLinkbotI class so that you can make your complex robotics programs simpler, cleaner and readable. It also has extra functions that helps you program complex actions in one line of code.
 
 * Code Examples
 
