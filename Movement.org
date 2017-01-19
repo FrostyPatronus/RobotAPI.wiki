@@ -9,5 +9,9 @@ Robot drives forward.
 ** =turnLeft(double angle)=
 Robot turns left with the angle specified. 
 
+*If this method was not given an argument, then by default it will turn left 90 degrees*
+
 ** =turnRight(double angle)=
 Robot turns right with the angle specified. 
+
+*If this method was not given an argument, then by default it will turn right 90 degrees*
