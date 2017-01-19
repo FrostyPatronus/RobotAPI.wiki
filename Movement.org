@@ -1,0 +1,3 @@
+* Movement
+The RobotAPI preserves the names of all the CLinkbotI methods (=driveDistance= in the =CLinkbotI= class is also =driveDistance= in the =Robot= class)
+
