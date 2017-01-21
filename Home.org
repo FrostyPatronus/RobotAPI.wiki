@@ -29,7 +29,7 @@ robot.turnLeft(90);
 robot.turnRight(90);
 #+END_EXAMPLE
 
-** 1.) Accelerometer
+** 2.) Accelerometer
 *** CLinkbotI code 👎 
 #+BEGIN_EXAMPLE
 robot2.driveDistanceNB(100, radius);
