@@ -6,23 +6,49 @@ RobotAPI is a program that wraps the annoying, convoluted syntax of the CLinkbot
 
 * Code Examples
 
+** 1.) Initializing
+
 *** CLinkbotI code 👎 
 #+BEGIN_EXAMPLE
 double radius = 1.75, trackwidth = 3.69;
 CLinkbotI robot;
+robot.setSpeed(4);
 
 robot.driveDistance(10, radius);
 robot.turnLeft(90, radius, trackwidth);
 robot.turnRight(90, radius, trackwidth);
-
 #+END_EXAMPLE
 
 *** RobotAPI code 🥇 
 #+BEGIN_EXAMPLE
 double radius = 1.75, trackwidth = 3.69
-Robot robot = Robot(radius, trackwidth);
+Robot robot = Robot(radius, trackwidth, 4);
 
 robot.driveDistance(10);
 robot.turnLeft(90);
 robot.turnRight(90);
+#+END_EXAMPLE
+
+** 1.) Accelerometer
+*** CLinkbotI code 👎 
+#+BEGIN_EXAMPLE
+robot2.driveDistanceNB(100, radius);
+
+robot.getAccelerometerData(NULL, y1, NULL);
+robot.getAccelerometerData(NULL, y2, NULL);
+
+while(abs(y2 - y1) < 0.03) {
+    robot.getAccelerometerData(NULL, y2, NULL);
+}
+#+END_EXAMPLE
+
+*** RobotAPI code 🥇
+#+BEGIN_EXAMPLE
+void helper() {
+    robot2.holdJoints();
+    robot.driveDistance(5);
+}
+
+robot2.driveDistanceNB(10);
+robot.onBump(helper);
 #+END_EXAMPLE
