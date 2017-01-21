@@ -32,6 +32,8 @@ robot.turnRight(90);
 ** 2.) Accelerometer
 *** CLinkbotI code 👎 
 #+BEGIN_EXAMPLE
+double y1, y2;
+
 robot2.driveDistanceNB(100, radius);
 
 robot.getAccelerometerData(NULL, y1, NULL);
