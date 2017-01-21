@@ -54,6 +54,6 @@ void helper() {
     robot.driveDistance(5);
 }
 
-robot2.driveDistanceNB(10);
+robot2.driveDistanceNB(100);
 robot.onBump(helper);
 #+END_EXAMPLE
