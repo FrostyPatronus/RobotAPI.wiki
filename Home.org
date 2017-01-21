@@ -40,6 +40,9 @@ robot.getAccelerometerData(NULL, y2, NULL);
 while(abs(y2 - y1) < 0.03) {
     robot.getAccelerometerData(NULL, y2, NULL);
 }
+
+robot2.holdJoints();
+robot.driveDistance(5, radius);
 #+END_EXAMPLE
 
 *** RobotAPI code 🥇
