@@ -1,7 +1,9 @@
 * Table of Contents
-** 1. Starting Out
-    1. 
-    2. 
+1. Starting Out
+    1. [[https://github.com/FrostyPatronus/RobotAPI/wiki/How-to-Initialize-a-Robot!][How to Initialize a Robot]]
+
+2. Reference
+    1. [[https://github.com/FrostyPatronus/RobotAPI/wiki/Movement][Movement Functions]]
 
 For questions, DO NOT HESITATE to email me:
 t.samson@nvusd.org
