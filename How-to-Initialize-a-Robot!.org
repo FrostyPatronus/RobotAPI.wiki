@@ -1,11 +1,13 @@
-# Initializing a Robot in RobotAPI
+* Initializing a Robot in RobotAPI
 
+** Case one:
+/All my Linkbots have the same radius and trackwidth, but I want them to have different speeds/
 #+BEGIN_EXAMPLE
 #include "robot.ch"
 
 Robot::defaultR = 1.75;
 Robot::defaultTW = 3.69;
     
-Robot robot1 = Robot(3);
-Robot robot2 = Robot(3);
+Robot robot1 = Robot(3); // Initialize robot1 with a speed of 3
+Robot robot2 = Robot(4); // Initialize robot2 with a speed of 4
 #+END_EXAMPLE
