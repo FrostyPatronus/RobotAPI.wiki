@@ -1,7 +1,7 @@
 * Initializing a Robot in RobotAPI
 
 ** Case one:
-"/All my Linkbots have the same radius and trackwidth, but I want them to have different speeds/"
+**"/All my Linkbots have the same radius and trackwidth, but I want them to have different speeds/"
 #+BEGIN_EXAMPLE
 #include "robot.ch"
 
